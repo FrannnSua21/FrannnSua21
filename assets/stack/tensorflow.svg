@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="104" height="108" viewBox="0 0 104 108">
+<title>TensorFlow</title>
+<style>
+@keyframes lift { 0%, 32%, 100% {transform:translateY(0)} 16% {transform:translateY(-6px)} }
+@media (prefers-reduced-motion: no-preference) {
+  .logo { animation: lift 4.8s ease-in-out 0.21s infinite }
+}
+</style>
+<rect x="1" y="4" width="102" height="100" rx="17" fill="#f4f7fc" stroke="#cad5e6"/>
+<g class="logo">
+<svg x="26" y="18" width="52" height="52" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 128 128">
+  <path d="m61.55 128-21.84-12.68V40.55L6.81 59.56l.08-28.32L61.55 0zM66.46 0v128l21.84-12.68V79.31l16.49 9.53-.1-24.63-16.39-9.36v-14.3l32.89 19.01-.08-28.32z" fill="#ff6f00" />
+</svg>
+</g>
+<text x="52" y="89" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#18253e">TensorFlow</text>
+<rect x="38" y="99" width="28" height="3" rx="1.5" fill="#537ce1"/>
+</svg>

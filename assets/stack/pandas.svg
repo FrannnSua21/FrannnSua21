@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="104" height="108" viewBox="0 0 104 108">
+<title>pandas</title>
+<style>
+@keyframes lift { 0%, 32%, 100% {transform:translateY(0)} 16% {transform:translateY(-6px)} }
+@media (prefers-reduced-motion: no-preference) {
+  .logo { animation: lift 4.8s ease-in-out 0.84s infinite }
+}
+</style>
+<rect x="1" y="4" width="102" height="100" rx="17" fill="#f4f7fc" stroke="#cad5e6"/>
+<g class="logo">
+<svg x="26" y="18" width="52" height="52" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"><path fill="#130754" d="M46.236 7.567h13.99v29.047h-13.99Zm0 59.668h13.99V96.28h-13.99Z"/><path fill="#ffca00" d="M46.236 45.092h13.99v13.705h-13.99Z"/><path fill="#130754" d="M23.763 31.446h13.989V128h-13.99ZM68.245 91.2h13.99v29.046h-13.99Zm0-59.72h13.99v29.047h-13.99Z"/><path fill="#e70488" d="M68.245 69.011h13.99v13.705h-13.99Z"/><path fill="#130754" d="M90.248 0h13.99v96.554h-13.99Z"/></svg>
+</g>
+<text x="52" y="89" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#18253e">pandas</text>
+<rect x="38" y="99" width="28" height="3" rx="1.5" fill="#537ce1"/>
+</svg>
