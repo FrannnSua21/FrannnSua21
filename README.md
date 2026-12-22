@@ -3,86 +3,122 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:162d46,100:2563eb&height=190&section=header&text=Franco%20Rojas%20Luque&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Systems%20Engineering%20%7C%20Software%20Development&descSize=14&descAlignY=60" width="100%"/>
+<img src="./assets/catt.webp" width="100%" alt="Black Cat Banner"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3500&pause=1500&color=58A6FF&center=true&vCenter=true&width=650&lines=Systems+Engineering+Student;Software+Development;Artificial+Intelligence+%26+Neural+Networks;Digital+Twins+%26+Computational+Models" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2500&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&height=50&lines=Systems+Engineering;Software+Development;Artificial+Intelligence;Neural+Networks+%26+Digital+Twins;Computational+Models+%26+3D+Simulation" alt="Typing SVG"/>
 
-<br>
-
-<a href="https://github.com/FranquiroErome67">
-  <img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=white"/>
+<a href="https://github.com/FrannnSua21">
+<img src="https://img.shields.io/badge/GitHub-FrannnSua21-161B22?style=flat-square&logo=github&logoColor=white"/>
 </a>
 
-<img src="https://img.shields.io/badge/Peru-0d1117?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/Status-Building%20Projects-22C55E?style=flat-square&labelColor=161B22"/>
 
-<img src="https://komarev.com/ghpvc/?username=FranquiroErome67&color=2563eb&style=for-the-badge&label=PROFILE+VIEWS"/>
+<img src="https://komarev.com/ghpvc/?username=FrannnSua21&color=7c3aed&style=flat-square&label=Visitors"/>
 
 </div>
 
----
-
 <!-- ==================== ABOUT ME ==================== -->
 
-## About Me
+## 👨‍💻 About Me
 
-I am a Systems Engineering student interested in software
-development, artificial intelligence, mathematical modeling
-and emerging technologies.
+<img align="right" width="200" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding"/>
 
-My goal is to develop technological solutions that combine
-engineering, research and innovation to solve real-world problems.
+I'm **Franco Rojas Luque**, a Systems Engineering student interested in software development, artificial intelligence and scientific research.
 
-```yaml
-profile:
-  name: Franco Rojas Luque
-  education: Systems Engineering
-  university: Universidad Nacional del Altiplano
-  country: Peru
+- 🧠 Artificial Intelligence & Neural Networks.
+- 🌐 Digital Twins & Computational Models.
+- 📐 Mathematics & Scientific Computing.
+- 💻 Web & Mobile Development.
+- 🔬 Research & Technological Innovation.
 
-interests:
-  - Software Engineering
-  - Artificial Intelligence
-  - Neural Networks
-  - Digital Twins
-  - Computational Modeling
-  - Mathematical Algorithms
+**Always learning, experimenting and building.**
 
-current_focus:
-  - Research and Development
-  - Intelligent Systems
-  - 3D Visualization
-  - Scientific Computing
-```
+<br clear="both"/>
 
 ---
 
-<!-- ==================== TECHNOLOGIES ==================== -->
+<!-- ==================== TECHNOLOGY STACK ==================== -->
 
-## Technology Stack
+## ⚡ Technology Stack
 
 <div align="center">
 
-### Programming Languages
+<table>
+<tr>
+<td align="center" width="200">
+<strong>Programming Languages</strong>
+</td>
+<td align="center">
 
 <img src="https://skillicons.dev/icons?i=python,cpp,java,php,dart,js&theme=dark"/>
 
-### Frontend & Mobile Development
+</td>
+</tr>
 
-<img src="https://skillicons.dev/icons?i=html,css,react,flutter,threejs&theme=dark"/>
+<tr>
+<td align="center">
+<strong>Web Development</strong>
+</td>
+<td align="center">
 
-### Artificial Intelligence & Data Science
+<img src="https://skillicons.dev/icons?i=html,css,react,threejs&theme=dark"/>
+
+</td>
+</tr>
+
+<tr>
+<td align="center">
+<strong>Mobile Development</strong>
+</td>
+<td align="center">
+
+<img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio&theme=dark"/>
+
+</td>
+</tr>
+
+<tr>
+<td align="center">
+<strong>Artificial Intelligence</strong>
+</td>
+<td align="center">
 
 <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark"/>
 
-<br><br>
+</td>
+</tr>
 
-<img src="https://img.shields.io/badge/NumPy-0d1117?style=flat-square&logo=numpy&logoColor=4DABCF"/>
-<img src="https://img.shields.io/badge/Pandas-0d1117?style=flat-square&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/Jupyter-0d1117?style=flat-square&logo=jupyter&logoColor=F37626"/>
+<tr>
+<td align="center">
+<strong>Databases</strong>
+</td>
+<td align="center">
 
-### Databases & Development Tools
+<img src="https://skillicons.dev/icons?i=mysql&theme=dark"/>
 
-<img src="https://skillicons.dev/icons?i=mysql,git,github,docker,linux,vscode&theme=dark"/>
+</td>
+</tr>
+
+<tr>
+<td align="center">
+<strong>Development Tools</strong>
+</td>
+<td align="center">
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode&theme=dark"/>
+
+</td>
+</tr>
+
+</table>
+
+<br>
+
+<img src="https://img.shields.io/badge/NumPy-161B22?style=flat-square&logo=numpy&logoColor=4DABCF"/>
+<img src="https://img.shields.io/badge/Pandas-161B22?style=flat-square&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-161B22?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Jupyter-161B22?style=flat-square&logo=jupyter&logoColor=F37626"/>
+<img src="https://img.shields.io/badge/LaTeX-161B22?style=flat-square&logo=latex&logoColor=white"/>
 
 </div>
 
@@ -90,37 +126,30 @@ current_focus:
 
 <!-- ==================== RESEARCH ==================== -->
 
-## Research & Development
-
-| Research Area | Focus |
-| :--- | :--- |
-| Artificial Intelligence | Machine learning and intelligent systems |
-| Neural Networks | CNN, MLP and Transformer architectures |
-| Digital Twins | Virtual representation and simulation |
-| Computational Modeling | Mathematical and predictive models |
-| 3D Visualization | Interactive scientific environments |
-| Software Engineering | Design and development of scalable systems |
-
----
-
-<!-- ==================== PROJECTS ==================== -->
-
-## Project Interests
+## 🔬 Research & Development
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### Artificial Intelligence
+### 🧠 Artificial Intelligence
 
-Development of intelligent systems using machine learning and neural network architectures.
+- Machine Learning
+- Deep Learning
+- Neural Networks
+- CNN & Transformers
+- Predictive Models
 
 </td>
 <td width="50%" valign="top">
 
-### Digital Twins
+### 🌐 Digital Twins
 
-Computational models, predictive simulations and interactive 3D environments.
+- Virtual Environments
+- Computational Simulation
+- Interactive 3D Visualization
+- Predictive Simulation
+- Intelligent Systems
 
 </td>
 </tr>
@@ -128,16 +157,105 @@ Computational models, predictive simulations and interactive 3D environments.
 <tr>
 <td width="50%" valign="top">
 
-### Software Development
+### 💻 Software Engineering
 
-Web applications, mobile applications and technological solutions.
+- Web Applications
+- Mobile Applications
+- Software Architecture
+- Database Management
+- Version Control
 
 </td>
 <td width="50%" valign="top">
 
-### Scientific Computing
+### 📐 Scientific Computing
 
-Mathematical algorithms, data analysis and computational simulations.
+- Mathematical Modeling
+- Numerical Methods
+- Data Analysis
+- Computational Algorithms
+- Scientific Visualization
+
+</td>
+</tr>
+</table>
+
+---
+
+<!-- ==================== FEATURED PROJECTS ==================== -->
+
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🌎 Computational Model
+
+Computational modeling focused on neural networks, predictive simulations and interactive 3D environments.
+
+<img src="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python"/>
+<img src="https://img.shields.io/badge/AI-7C3AED?style=flat-square"/>
+<img src="https://img.shields.io/badge/3D-0284C7?style=flat-square"/>
+
+<br><br>
+
+<a href="https://github.com/FrannnSua21/Modelo-Computacional---proyecto-final">
+<img src="https://img.shields.io/badge/View%20Repository-161B22?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+### 🏔️ Puno Fest Travel
+
+Technological platform focused on tourism, travel and digital services.
+
+<img src="https://img.shields.io/badge/Flutter-161B22?style=flat-square&logo=flutter&logoColor=54C5F8"/>
+<img src="https://img.shields.io/badge/Dart-161B22?style=flat-square&logo=dart"/>
+
+<br><br>
+
+<a href="https://github.com/FrannnSua21/puno-fest-travel">
+<img src="https://img.shields.io/badge/View%20Repository-161B22?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 🛡️ CVSS & EPSS Analyzer
+
+Vulnerability analysis and risk assessment using CVSS and EPSS metrics.
+
+<img src="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python"/>
+<img src="https://img.shields.io/badge/Cybersecurity-7C3AED?style=flat-square"/>
+
+<br><br>
+
+<a href="https://github.com/FrannnSua21/analizador-cvss-epss">
+<img src="https://img.shields.io/badge/View%20Repository-161B22?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+### 🚘 Enterprise Management
+
+Software project focused on business management and information systems.
+
+<img src="https://img.shields.io/badge/PHP-161B22?style=flat-square&logo=php"/>
+<img src="https://img.shields.io/badge/MySQL-161B22?style=flat-square&logo=mysql"/>
+
+<br><br>
+
+<a href="https://github.com/FrannnSua21/empresa-autos">
+<img src="https://img.shields.io/badge/View%20Repository-161B22?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </td>
 </tr>
@@ -147,54 +265,48 @@ Mathematical algorithms, data analysis and computational simulations.
 
 <!-- ==================== GITHUB STATISTICS ==================== -->
 
-## GitHub Statistics
+## 📊 GitHub Statistics
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=FranquiroErome67&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&rank_icon=github"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=FrannnSua21&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=38BDF8&text_color=C9D1D9" alt="GitHub Stats"/>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FranquiroErome67&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&langs_count=8"/>
+<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FrannnSua21&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&langs_count=8" alt="Top Languages"/>
 
 <br><br>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=FranquiroErome67&theme=github-dark-blue&hide_border=true&background=0D1117"/>
+<img width="85%" src="https://streak-stats.demolab.com?user=FrannnSua21&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=38BDF8&currStreakLabel=A78BFA" alt="GitHub Streak"/>
 
 </div>
 
 ---
 
-<!-- ==================== ACTIVITY ==================== -->
+<!-- ==================== CONTRIBUTIONS ==================== -->
 
-## Contribution Activity
+## 📈 Contribution Activity
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=FranquiroErome67&bg_color=0d1117&color=58a6ff&line=2563eb&point=ffffff&area=true&area_color=162d46&hide_border=true&radius=8"/>
+<img src="https://ghchart.rshah.org/A78BFA/FrannnSua21" width="100%" alt="GitHub Contributions"/>
 
 </div>
 
 ---
-
-<!-- ==================== CONTACT ==================== -->
-
-## Connect With Me
-
-<div align="center">
-
-<a href="https://github.com/FranquiroErome67">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<br><br>
-
-<i>Open to learning, research and technological collaboration.</i>
-
-</div>
 
 <!-- ==================== FOOTER ==================== -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,50:162d46,100:0d1117&height=100&section=footer" width="100%"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=2000&color=A78BFA&center=true&vCenter=true&width=500&lines=Learn.+Build.+Innovate.;Turning+ideas+into+technology." alt="Footer Animation"/>
+
+<br>
+
+<a href="https://github.com/FrannnSua21?tab=repositories">
+<img src="https://img.shields.io/badge/Explore%20My%20Repositories-161B22?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br><br>
+
+<sub>Designed with curiosity, creativity and technology.</sub>
 
 </div>
