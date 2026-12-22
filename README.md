@@ -1,38 +1,26 @@
-# Franco Rojas Luque
-
-<img align="right" width="34%" src="./assets/catt.jpg" alt="A wide-eyed black cat against a pixelated blue skyline">
-
-**Systems Engineering student** · [@FrannnSua21](https://github.com/FrannnSua21)
-
-I build web and mobile applications and explore how neural networks, digital twins and scientific computing can help solve real-world problems.
-
-<br clear="right">
-
-## 🛠️ Projects
-
-| Project | What it does |
-| :--- | :--- |
-| [Puno Fest Travel](https://github.com/FrannnSua21/puno-fest-travel) | A Flutter prototype for discovering festivals, following parade routes and finding local attractions in Puno. |
-| [CVSS & EPSS Analyzer](https://github.com/FrannnSua21/analizador-cvss-epss) | A Python tool that helps prioritize vulnerabilities using both severity scores and estimated exploitation probabilities. |
-| [Interactive Function Plotter](https://github.com/FrannnSua21/Interactive-2D-3D-and-Polar-Functions-in-Code-Blocks) | A C++ graphing tool for exploring 2D and 3D functions and polar curves. |
-| [Empresa Autos](https://github.com/FrannnSua21/empresa-autos) | A business management app built with PHP and CodeIgniter 4, with a login page and dashboard. |
-
-## ⚡ Languages & tools
-
-**Programming**<br>
-`Python` `C++` `Java` `PHP` `Dart` `JavaScript`
-
-**Machine learning & scientific computing**<br>
-`PyTorch` `TensorFlow` `scikit-learn` `NumPy` `pandas` `Matplotlib` `Jupyter` `LaTeX`
-
-**Web, mobile & 3D**<br>
-`HTML` `CSS` `React` `Three.js` `Flutter` `Android Studio`
-
-**Databases & development tools**<br>
-`MySQL` `Git` `GitHub` `Docker` `Linux` `VS Code`
-
----
-
 <p align="center">
-  <a href="https://github.com/FrannnSua21?tab=repositories"><strong>Browse all repositories</strong></a>
+  <img src="./assets/catt.jpg" width="360" alt="A wide-eyed black cat against a pixelated blue skyline">
+</p>
+
+<h1 align="center">Franco Rojas Luque</h1>
+
+<h3 align="center">💻 Programming languages</h3>
+<p align="center">
+  <code>Python</code> <code>C++</code> <code>Java</code> <code>JavaScript</code> <code>PHP</code> <code>Dart</code>
+</p>
+
+<h3 align="center">🌐 Web, mobile &amp; 3D</h3>
+<p align="center">
+  <code>HTML</code> <code>CSS</code> <code>React</code> <code>Three.js</code> <code>Flutter</code> <code>Android Studio</code>
+</p>
+
+<h3 align="center">🧠 Machine learning &amp; scientific computing</h3>
+<p align="center">
+  <code>PyTorch</code> <code>TensorFlow</code> <code>scikit-learn</code><br>
+  <code>NumPy</code> <code>pandas</code> <code>Matplotlib</code> <code>Jupyter</code> <code>LaTeX</code>
+</p>
+
+<h3 align="center">⚙️ Databases &amp; development tools</h3>
+<p align="center">
+  <code>MySQL</code> <code>Git</code> <code>GitHub</code> <code>Docker</code> <code>Linux</code> <code>VS Code</code>
 </p>
