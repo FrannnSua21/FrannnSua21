@@ -1,15 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="104" height="108" viewBox="0 0 104 108">
+<svg xmlns="http://www.w3.org/2000/svg" width="104" height="118" viewBox="0 0 104 118">
 <title>PyTorch</title>
 <style>
-@keyframes lift { 0%, 32%, 100% {transform:translateY(0)} 16% {transform:translateY(-6px)} }
+@keyframes lift { 0%, 32%, 100% {transform:translateY(0)} 16% {transform:translateY(-4px)} }
 @media (prefers-reduced-motion: no-preference) {
   .logo { animation: lift 4.8s ease-in-out 0.00s infinite }
 }
 </style>
-<rect x="1" y="4" width="102" height="100" rx="17" fill="#f4f7fc" stroke="#cad5e6"/>
+<defs>
+<linearGradient id="surface" x2=".35" y2="1">
+<stop stop-color="#263555"/><stop offset="1" stop-color="#111c33"/>
+</linearGradient>
+</defs>
+<rect x="1" y="4" width="102" height="110" rx="16" fill="url(#surface)" stroke="#394967"/>
+<path d="M34 4h36" stroke="#84aaff" stroke-width="2" stroke-linecap="round"/>
 <g class="logo">
-<svg x="26" y="18" width="52" height="52" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"><path fill="#EE4C2C" d="M100.1 38.3l-9.2 9.2c15.1 15.1 15.1 39.4 0 54.3-15.1 15.1-39.4 15.1-54.3 0-15.1-15.1-15.1-39.4 0-54.3l24-24 3.4-3.4V2L27.8 38.2C7.7 58.3 7.7 90.8 27.8 111s52.6 20.1 72.4 0c20.1-20.2 20.1-52.5-.1-72.7z"/><circle fill="#EE4C2C" transform="rotate(-88.939 82.069 29.398) scale(.99997)" cx="82.1" cy="29.4" r="6.7"/></svg>
+<rect x="22" y="17" width="60" height="60" rx="17" fill="#f5f8ff"/>
+<svg x="30" y="25" width="44" height="44" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"><path fill="#EE4C2C" d="M100.1 38.3l-9.2 9.2c15.1 15.1 15.1 39.4 0 54.3-15.1 15.1-39.4 15.1-54.3 0-15.1-15.1-15.1-39.4 0-54.3l24-24 3.4-3.4V2L27.8 38.2C7.7 58.3 7.7 90.8 27.8 111s52.6 20.1 72.4 0c20.1-20.2 20.1-52.5-.1-72.7z"/><circle fill="#EE4C2C" transform="rotate(-88.939 82.069 29.398) scale(.99997)" cx="82.1" cy="29.4" r="6.7"/></svg>
 </g>
-<text x="52" y="89" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#18253e">PyTorch</text>
-<rect x="38" y="99" width="28" height="3" rx="1.5" fill="#537ce1"/>
+<text x="52" y="99" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#eef5ff">PyTorch</text>
 </svg>
