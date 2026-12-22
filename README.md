@@ -4,21 +4,11 @@
 
 **Systems Engineering student** · [@FrannnSua21](https://github.com/FrannnSua21)
 
-I build interactive tools for exploring data, from 3D temperature maps of Peru to a mobile guide to festivals in Puno.
-
-I'm interested in digital twins, neural networks and scientific computing. I especially enjoy turning a mathematical model into something people can explore.
+I build web and mobile applications and explore how neural networks, digital twins and scientific computing can help solve real-world problems.
 
 <br clear="right">
 
-## 🌎 Featured project
-
-### [Perú Thermo-DT · Interactive thermal atlas](https://github.com/FrannnSua21/Modelo-Computacional---proyecto-final)
-
-Explore air temperatures across Peru’s 25 regions in 3D. Zoom in on one of 293 localities, compare its temperature history with the regional average and see what a Transformer predicts for the next hour or month.
-
-[![Perú Thermo-DT showing a 3D temperature map of Peru, recent observations and a forecast](https://raw.githubusercontent.com/FrannnSua21/Modelo-Computacional---proyecto-final/main/docs/imagenes/peru.jpg)](https://github.com/FrannnSua21/Modelo-Computacional---proyecto-final)
-
-## 🛠️ More projects
+## 🛠️ Projects
 
 | Project | What it does |
 | :--- | :--- |
