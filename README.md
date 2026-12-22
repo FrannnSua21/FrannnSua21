@@ -1,312 +1,48 @@
+# Franco Rojas Luque
 
-<!-- ==================== HEADER ==================== -->
+<img align="right" width="34%" src="./assets/catt.jpg" alt="A wide-eyed black cat against a pixelated blue skyline">
 
-<div align="center">
+**Systems Engineering student** · [@FrannnSua21](https://github.com/FrannnSua21)
 
-<img src="./assets/catt.webp" width="100%" alt="Black Cat Banner"/>
+I build interactive tools for exploring data, from 3D temperature maps of Peru to a mobile guide to festivals in Puno.
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2500&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&height=50&lines=Systems+Engineering;Software+Development;Artificial+Intelligence;Neural+Networks+%26+Digital+Twins;Computational+Models+%26+3D+Simulation" alt="Typing SVG"/>
+I'm interested in digital twins, neural networks and scientific computing. I especially enjoy turning a mathematical model into something people can explore.
 
-<a href="https://github.com/FrannnSua21">
-<img src="https://img.shields.io/badge/GitHub-FrannnSua21-161B22?style=flat-square&logo=github&logoColor=white"/>
-</a>
+<br clear="right">
 
-<img src="https://img.shields.io/badge/Status-Building%20Projects-22C55E?style=flat-square&labelColor=161B22"/>
+## 🌎 Featured project
 
-<img src="https://komarev.com/ghpvc/?username=FrannnSua21&color=7c3aed&style=flat-square&label=Visitors"/>
+### [Perú Thermo-DT · Interactive thermal atlas](https://github.com/FrannnSua21/Modelo-Computacional---proyecto-final)
 
-</div>
+Explore air temperatures across Peru’s 25 regions in 3D. Zoom in on one of 293 localities, compare its temperature history with the regional average and see what a Transformer predicts for the next hour or month.
 
-<!-- ==================== ABOUT ME ==================== -->
+[![Perú Thermo-DT showing a 3D temperature map of Peru, recent observations and a forecast](https://raw.githubusercontent.com/FrannnSua21/Modelo-Computacional---proyecto-final/main/docs/imagenes/peru.jpg)](https://github.com/FrannnSua21/Modelo-Computacional---proyecto-final)
 
-## 👨‍💻 About Me
+## 🛠️ More projects
 
-<img align="right" width="200" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding"/>
+| Project | What it does |
+| :--- | :--- |
+| [Puno Fest Travel](https://github.com/FrannnSua21/puno-fest-travel) | A Flutter prototype for discovering festivals, following parade routes and finding local attractions in Puno. |
+| [CVSS & EPSS Analyzer](https://github.com/FrannnSua21/analizador-cvss-epss) | A Python tool that helps prioritize vulnerabilities using both severity scores and estimated exploitation probabilities. |
+| [Interactive Function Plotter](https://github.com/FrannnSua21/Interactive-2D-3D-and-Polar-Functions-in-Code-Blocks) | A C++ graphing tool for exploring 2D and 3D functions and polar curves. |
+| [Empresa Autos](https://github.com/FrannnSua21/empresa-autos) | A business management app built with PHP and CodeIgniter 4, with a login page and dashboard. |
 
-I'm **Franco Rojas Luque**, a Systems Engineering student interested in software development, artificial intelligence and scientific research.
+## ⚡ Languages & tools
 
-- 🧠 Artificial Intelligence & Neural Networks.
-- 🌐 Digital Twins & Computational Models.
-- 📐 Mathematics & Scientific Computing.
-- 💻 Web & Mobile Development.
-- 🔬 Research & Technological Innovation.
+**Programming**<br>
+`Python` `C++` `Java` `PHP` `Dart` `JavaScript`
 
-**Always learning, experimenting and building.**
+**Machine learning & scientific computing**<br>
+`PyTorch` `TensorFlow` `scikit-learn` `NumPy` `pandas` `Matplotlib` `Jupyter` `LaTeX`
 
-<br clear="both"/>
+**Web, mobile & 3D**<br>
+`HTML` `CSS` `React` `Three.js` `Flutter` `Android Studio`
 
----
-
-<!-- ==================== TECHNOLOGY STACK ==================== -->
-
-## ⚡ Technology Stack
-
-<div align="center">
-
-<table>
-<tr>
-<td align="center" width="200">
-<strong>Programming Languages</strong>
-</td>
-<td align="center">
-
-<img src="https://skillicons.dev/icons?i=python,cpp,java,php,dart,js&theme=dark"/>
-
-</td>
-</tr>
-
-<tr>
-<td align="center">
-<strong>Web Development</strong>
-</td>
-<td align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,react,threejs&theme=dark"/>
-
-</td>
-</tr>
-
-<tr>
-<td align="center">
-<strong>Mobile Development</strong>
-</td>
-<td align="center">
-
-<img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio&theme=dark"/>
-
-</td>
-</tr>
-
-<tr>
-<td align="center">
-<strong>Artificial Intelligence</strong>
-</td>
-<td align="center">
-
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark"/>
-
-</td>
-</tr>
-
-<tr>
-<td align="center">
-<strong>Databases</strong>
-</td>
-<td align="center">
-
-<img src="https://skillicons.dev/icons?i=mysql&theme=dark"/>
-
-</td>
-</tr>
-
-<tr>
-<td align="center">
-<strong>Development Tools</strong>
-</td>
-<td align="center">
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode&theme=dark"/>
-
-</td>
-</tr>
-
-</table>
-
-<br>
-
-<img src="https://img.shields.io/badge/NumPy-161B22?style=flat-square&logo=numpy&logoColor=4DABCF"/>
-<img src="https://img.shields.io/badge/Pandas-161B22?style=flat-square&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/Matplotlib-161B22?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Jupyter-161B22?style=flat-square&logo=jupyter&logoColor=F37626"/>
-<img src="https://img.shields.io/badge/LaTeX-161B22?style=flat-square&logo=latex&logoColor=white"/>
-
-</div>
+**Databases & development tools**<br>
+`MySQL` `Git` `GitHub` `Docker` `Linux` `VS Code`
 
 ---
 
-<!-- ==================== RESEARCH ==================== -->
-
-## 🔬 Research & Development
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🧠 Artificial Intelligence
-
-- Machine Learning
-- Deep Learning
-- Neural Networks
-- CNN & Transformers
-- Predictive Models
-
-</td>
-<td width="50%" valign="top">
-
-### 🌐 Digital Twins
-
-- Virtual Environments
-- Computational Simulation
-- Interactive 3D Visualization
-- Predictive Simulation
-- Intelligent Systems
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### 💻 Software Engineering
-
-- Web Applications
-- Mobile Applications
-- Software Architecture
-- Database Management
-- Version Control
-
-</td>
-<td width="50%" valign="top">
-
-### 📐 Scientific Computing
-
-- Mathematical Modeling
-- Numerical Methods
-- Data Analysis
-- Computational Algorithms
-- Scientific Visualization
-
-</td>
-</tr>
-</table>
-
----
-
-<!-- ==================== FEATURED PROJECTS ==================== -->
-
-## 🚀 Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🌎 Computational Model
-
-Computational modeling focused on neural networks, predictive simulations and interactive 3D environments.
-
-<img src="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python"/>
-<img src="https://img.shields.io/badge/AI-7C3AED?style=flat-square"/>
-<img src="https://img.shields.io/badge/3D-0284C7?style=flat-square"/>
-
-<br><br>
-
-<a href="https://github.com/FrannnSua21/Modelo-Computacional---proyecto-final">
-<img src="https://img.shields.io/badge/View%20Repository-161B22?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-
-<td width="50%" valign="top">
-
-### 🏔️ Puno Fest Travel
-
-Technological platform focused on tourism, travel and digital services.
-
-<img src="https://img.shields.io/badge/Flutter-161B22?style=flat-square&logo=flutter&logoColor=54C5F8"/>
-<img src="https://img.shields.io/badge/Dart-161B22?style=flat-square&logo=dart"/>
-
-<br><br>
-
-<a href="https://github.com/FrannnSua21/puno-fest-travel">
-<img src="https://img.shields.io/badge/View%20Repository-161B22?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### 🛡️ CVSS & EPSS Analyzer
-
-Vulnerability analysis and risk assessment using CVSS and EPSS metrics.
-
-<img src="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python"/>
-<img src="https://img.shields.io/badge/Cybersecurity-7C3AED?style=flat-square"/>
-
-<br><br>
-
-<a href="https://github.com/FrannnSua21/analizador-cvss-epss">
-<img src="https://img.shields.io/badge/View%20Repository-161B22?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-
-<td width="50%" valign="top">
-
-### 🚘 Enterprise Management
-
-Software project focused on business management and information systems.
-
-<img src="https://img.shields.io/badge/PHP-161B22?style=flat-square&logo=php"/>
-<img src="https://img.shields.io/badge/MySQL-161B22?style=flat-square&logo=mysql"/>
-
-<br><br>
-
-<a href="https://github.com/FrannnSua21/empresa-autos">
-<img src="https://img.shields.io/badge/View%20Repository-161B22?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-</tr>
-</table>
-
----
-
-<!-- ==================== GITHUB STATISTICS ==================== -->
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=FrannnSua21&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=38BDF8&text_color=C9D1D9" alt="GitHub Stats"/>
-
-<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FrannnSua21&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&langs_count=8" alt="Top Languages"/>
-
-<br><br>
-
-<img width="85%" src="https://streak-stats.demolab.com?user=FrannnSua21&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=38BDF8&currStreakLabel=A78BFA" alt="GitHub Streak"/>
-
-</div>
-
----
-
-<!-- ==================== CONTRIBUTIONS ==================== -->
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://ghchart.rshah.org/A78BFA/FrannnSua21" width="100%" alt="GitHub Contributions"/>
-
-</div>
-
----
-
-<!-- ==================== FOOTER ==================== -->
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=2000&color=A78BFA&center=true&vCenter=true&width=500&lines=Learn.+Build.+Innovate.;Turning+ideas+into+technology." alt="Footer Animation"/>
-
-<br>
-
-<a href="https://github.com/FrannnSua21?tab=repositories">
-<img src="https://img.shields.io/badge/Explore%20My%20Repositories-161B22?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<br><br>
-
-<sub>Designed with curiosity, creativity and technology.</sub>
-
-</div>
+<p align="center">
+  <a href="https://github.com/FrannnSua21?tab=repositories"><strong>Browse all repositories</strong></a>
+</p>
